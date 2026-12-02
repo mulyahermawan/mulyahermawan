@@ -1,5 +1,5 @@
 ## Hi there 👋
-I am Mulya(mullkun).
+I'm Mulya(mullkun).
 - 📑 I’m currently learning 
 
 <!--

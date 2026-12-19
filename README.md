@@ -24,17 +24,17 @@ Here are some ideas to get you started:
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mulya_h.26) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@mullgenk2) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/mulya_h26) 
 
-# My Skills:
+## My Skills:
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,tailwind,vite,vue,java,cpp,markdown,git,github&perline=6)](https://skillicons.dev/)
 
-# 💻 Tech Stack:
+## 💻 Tech Stack:
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
 
 
-# 📊 GitHub Stats:
+## 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=mulyahermawan&theme=one_dark_pro&hide_border=true&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=mulyahermawan&theme=one_dark_pro&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=mulyahermawan&theme=one_dark_pro&hide_border=true&include_all_commits=true&count_private=false&layout=compact)

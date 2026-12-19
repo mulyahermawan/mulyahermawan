@@ -26,6 +26,7 @@ Here are some ideas to get you started:
 
 ## My Skills:
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,tailwind,vite,vue,java,cpp,markdown,git,github&perline=6)](https://skillicons.dev/)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
 ## 💻 Tech Stack:
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)

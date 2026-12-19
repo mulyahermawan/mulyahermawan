@@ -1,5 +1,5 @@
 
-https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:FF00E5,100:9D00FF&height=180&section=header&text=Mulya%20Hermawan&fontSize=70&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Frontend%20Developer%20|%20Designer&descAlignY=58&descSize=20
+https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:FF00E5,100:9D00FF&height=180&section=header&text=Mulya%20Hermawan&fontSize=70&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Frontend%20Developer%20and%20Designer&descAlignY=58&descSize=20
 
 ## Hi there 👋
 I'm Mulya(mullkun).

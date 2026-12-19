@@ -24,6 +24,9 @@ Here are some ideas to get you started:
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mulya_h.26) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@mullgenk2) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/mulya_h26) 
 
+# My Skills:
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,tailwind,vite,vue,java,cpp,markdown,git,github&perline=6)](https://skillicons.dev/)
+
 # 💻 Tech Stack:
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E)
 # 📊 GitHub Stats:

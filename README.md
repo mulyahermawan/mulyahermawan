@@ -1,3 +1,6 @@
+
+https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:FF00E5,100:9D00FF&height=180&section=header&text=Mulya%20Hermawan&fontSize=70&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Frontend%20Developer%20|%20Designer&descAlignY=58&descSize=20
+
 ## Hi there 👋
 I'm Mulya(mullkun).
 - 📑 I’m currently learning 
@@ -54,5 +57,10 @@ Here are some ideas to get you started:
 
 ---
 [![](https://komarev.com/ghpvc/?username=mulyahermawan&icon=4&color=0)](https://visitcount.itsvg.in)
+
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D00FF,50:FF00E5,100:00F5FF&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=30&fontColor=ffffff&fontAlignY=70&animation=twinkling" />
+</p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

@@ -26,7 +26,7 @@ Here are some ideas to get you started:
 # 💫 About Me:
 👤 I am a student who is interested in the world of web development and Information Technology.<br>🌱 Still in the development and learning stage .<br>🌐 I like English and Japanese.
 
-<a href="https://stardev.io/developers/mulyahermawan"><img alt="Check out mulyahermawan's profile on stardev.io" src="https://stardev.io/developers/mulyahermawan/badge/languages/global.svg" /></a>
+[![Check out mulyahermawan's profile on stardev.io](https://stardev.io/developers/mulyahermawan/badge/languages/global.svg)](https://stardev.io/developers/mulyahermawan)
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mulya_h.26) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@mullgenk2) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/mulya_h26) 

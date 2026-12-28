@@ -178,9 +178,6 @@ const mulya = {
 
 </div>
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mulyahermawan&theme=github-compact)
-<br/>
-![Recent Activity](https://github-readme-stats.vercel.app/api?username=mulyahermawan&show_icons=true&count_private=true&include_all_commits=true)
 
 ---
 
@@ -223,6 +220,8 @@ const mulya = {
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mulyahermawan&bg_color=0D1117&color=38BDF8&line=2563EB&point=FFFFFF&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Activity" />
 
 </div>
+
+![Recent Activity](https://github-readme-stats.vercel.app/api?username=mulyahermawan&show_icons=true&count_private=true&include_all_commits=true)
 
 ---
 

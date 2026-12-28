@@ -193,9 +193,8 @@ const mulya = {
 <!-- TROPHIES -->
 ## 🏆 GitHub Trophies
 
-<div align="center">
 [![trophy](https://github-profile-trophy.vercel.app/?username=mulyahermawan&theme=tokyonight&no-bg=true&no-frame=true&margin-w=8&column=4)](https://github.com/ryo-ma/github-profile-trophy)
-</div>
+
 
 ---
 

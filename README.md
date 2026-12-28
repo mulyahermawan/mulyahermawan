@@ -253,11 +253,7 @@ const mulya = {
 
 <div align="center">
 
-<img
-  width="100%"
-  src="./profile-3d-contrib/profile-night-view.svg"
-  alt="3D GitHub Contribution Calendar"
-/>
+![3D Contribution Calendar](./profile-3d-contrib/profile-night-rainbow.svg)
 
 </div>
 

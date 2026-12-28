@@ -38,6 +38,9 @@ I'm **Mulya Hermawan (ムリヤ)**, a student who is interested in the world of 
 - 💡 Enjoy exploring web technologies and programming.
 - 🚀 Always learning and improving my skills.
 
+
+![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mulyahermawan&theme=github_dark)
+
 ### 🧑‍💻 Developer Profile
 
 ```javascript
@@ -176,6 +179,9 @@ const mulya = {
 </a>
 
 </div>
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mulyahermawan&theme=github-compact)
+
+![Recent Activity](https://github-readme-stats.vercel.app/api?username=mulyahermawan&show_icons=true&count_private=true&include_all_commits=true)
 
 ---
 

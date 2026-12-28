@@ -28,12 +28,16 @@ Here are some ideas to get you started:
 
 [![Check out mulyahermawan's profile on stardev.io](https://stardev.io/developers/mulyahermawan/badge/languages/global.svg)](https://stardev.io/developers/mulyahermawan)
 
+[![Z-Library](https://img.shields.io/badge/Z--Library-Profile-000000?style=for-the-badge&logo=book&logoColor=white)](https://z-library.sk/profile/41551809/c9c956)
+
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mulya_h.26) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@mullgenk2) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/mulya_h26) 
 
 ## My Skills:
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,tailwind,vite,vue,java,cpp,bash,markdown,git,github&perline=6)](https://skillicons.dev/)
-
+<img src="https://skillicons.dev/icons?i=react,ts&theme=dark" />
+![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white)
 
 ## 💻 Tech Stack:
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)

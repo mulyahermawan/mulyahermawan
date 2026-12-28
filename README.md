@@ -35,17 +35,19 @@ Here are some ideas to get you started:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mulya_h.26) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@mullgenk2) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/mulya_h26) 
 
 ## My Skills:
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,tailwind,vite,vue,java,cpp,bash,markdown,git,github&perline=6)](https://skillicons.dev/)
-<img src="https://skillicons.dev/icons?i=react,ts&theme=dark" />
-![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,vite,vue,java,cpp,bash,markdown,git,github&perline=6)](https://skillicons.dev/)
+
+
 
 ## 💻 Tech Stack:
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-
-## 📊 GitHub Stats:
+##  GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=mulyahermawan&theme=one_dark_pro&hide_border=true&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=mulyahermawan&theme=one_dark_pro&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=mulyahermawan&theme=one_dark_pro&hide_border=true&include_all_commits=true&count_private=false&layout=compact)

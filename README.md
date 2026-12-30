@@ -104,9 +104,6 @@ const mulya = {
 <a href="https://react.dev/">
 <img src="https://skillicons.dev/icons?i=react" />
 </a>
-<a href="https://vuejs.org/">
-<img src="https://skillicons.dev/icons?i=vue" />
-</a>
 <a href="https://vitejs.dev/">
 <img src="https://skillicons.dev/icons?i=vite" />
 </a>
@@ -149,15 +146,12 @@ const mulya = {
 <br/>
 
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Vue-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" />
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
 <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
 
 <br/>
 
 <img src="https://img.shields.io/badge/daisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 
 </div>
 
